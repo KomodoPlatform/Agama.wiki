@@ -1,3 +1,6 @@
+v0.3.6b
+- Added ZEXO
+
 v0.3.6
 - Latest KMD bins based on `beta` branch
 - Create wallet refactor
